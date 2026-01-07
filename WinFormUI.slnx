@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Bus/Bus.csproj" Id="3d195e0d-201d-411a-99af-9376cb8dec38" />
+  <Project Path="Dal/Dal.csproj" Id="00c750e9-9460-43a6-9c52-c145627255bf" />
+  <Project Path="DesignWinForm/Gui.csproj" Id="2cb72ebe-035e-4870-b604-51f15dddfb16" />
+</Solution>
